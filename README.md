@@ -8,6 +8,8 @@ Fast offline WiFi & LAN file transfer, photos & clipboard: Android to PC.<br>
 
 <p align="center">
 <a href="#download">Download</a> ·
+<a href="docs/guides/README.md">Guides</a> ·
+<a href="docs/faq.md">FAQ</a> ·
 <a href="#privacy">Privacy</a> ·
 <a href="https://www.deskito.app/en/send">Website</a> ·
 <a href="https://github.com/deskitoapp">More Deskito apps</a>
@@ -78,6 +80,15 @@ The file for the colleague next door no longer goes through USB sticks, oversize
 - The app's data on the phone is encrypted with a key protected by the system (Android Keystore).
 
 Part of the Deskito family: simple apps that work offline, with no account. Privacy: https://deskito.app/en/privacy/send
+
+## Guides
+
+- [How to share clipboard text and links between PC and Android on LAN with a delivery receipt](docs/guides/en/share-clipboard-text-links-between-pc-android-on.md)
+- [How to transfer large files, photos and folders between phone and PC on your local network without cloud](docs/guides/en/transfer-large-files-photos-folders-between-phone-pc.md)
+
+All guides and languages: [docs/guides](docs/guides/README.md) · [FAQ](docs/faq.md)
+
+**Other languages:** [de-DE](docs/i18n/README.de-DE.md) · [es-ES](docs/i18n/README.es-ES.md) · [fr-FR](docs/i18n/README.fr-FR.md) · [id](docs/i18n/README.id.md) · [it-IT](docs/i18n/README.it-IT.md) · [nl-NL](docs/i18n/README.nl-NL.md) · [pl-PL](docs/i18n/README.pl-PL.md) · [pt-BR](docs/i18n/README.pt-BR.md) · [tr-TR](docs/i18n/README.tr-TR.md)
 
 ## Privacy
 
