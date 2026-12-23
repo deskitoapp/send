@@ -22,7 +22,7 @@
 <a href="https://www.deskito.app/en/send">Website</a>
 </p>
 
-<p align="center"><img src="assets/windows.png" width="860" alt="Deskito Send running on Windows 11"></p>
+<p align="center"><img src="assets/windows.png" width="420" alt="Deskito Send running on Windows"></p>
 
 Deskito Send moves files, photos and text between Android phones and Windows PCs on the same home or office network. Devices find each other, pair once with a 6-digit code, and transfer at network speed: no USB stick, no oversized email, no chat app, no account. Every delivery comes with a signed receipt.
 
