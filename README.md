@@ -35,7 +35,7 @@ Deskito Send moves files, photos and text between Android phones and Windows PCs
 | **Network** | Local network only. Files go directly from one device to the other, never through the internet. |
 | **Your data** | On the device. App data on Android is encrypted with a key protected by Android Keystore. |
 | **Languages** | English and Italian |
-| **Price** | Free for personal and educational use |
+| **Price** | Free for personal, educational and non-commercial use |
 
 ## Who it's for
 
@@ -168,7 +168,7 @@ All 13 answers: [docs/faq.md](docs/faq.md)
 
 ## License and support
 
-- Free for personal and educational use. Business use: see the [terms](https://www.deskito.app/en/terms) or write to [licenze@deskito.app](mailto:licenze@deskito.app).
+- Free for personal, educational and non-commercial use. Business use requires a commercial license: see [LICENSE.md](LICENSE.md), the [terms](https://www.deskito.app/en/terms) or write to [licenze@deskito.app](mailto:licenze@deskito.app).
 - Privacy policy: [www.deskito.app/en/privacy](https://www.deskito.app/en/privacy) · details for this app: [privacy and permissions](docs/privacy-and-permissions.md).
 - Questions and feedback: [deskitoapp@gmail.com](mailto:deskitoapp@gmail.com).
 - Source code is not public. This repository hosts the Windows releases, documentation and changelog.
